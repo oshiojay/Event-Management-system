@@ -29,7 +29,7 @@ style="max-width:500px; border-radius:12px; overflow:hidden;">
                 font-weight:bold;
                 letter-spacing:1px;
             ">
-                PRIMEPRESS LAUNDRY
+                Event Management System
             </h1>
 
         </td>
@@ -148,7 +148,7 @@ exports.resetPasswordTemplate = (data)=> {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reset Your Primepress Laundry Password</title>
+    <title>Reset Your Event Management System Password</title>
     <style>
         /* Mobile Styles */
         @media screen and (max-width: 600px) {
@@ -169,7 +169,7 @@ exports.resetPasswordTemplate = (data)=> {
                         <!-- Brand Header -->
                         <tr>
                             <td align="center" style="padding: 30px 20px; background-color: #ffffff; border-bottom: 1px solid #eeeeee;">
-                                <h1 style="margin: 0; color: #00d2ff; font-size: 24px; font-weight: 800; letter-spacing: 1px;">Primepress Laundry</h1>
+                                <h1 style="margin: 0; color: #00d2ff; font-size: 24px; font-weight: 800; letter-spacing: 1px;">Event Management System</h1>
                             </td>
                         </tr>
 
@@ -198,7 +198,7 @@ exports.resetPasswordTemplate = (data)=> {
                         <!-- Footer -->
                         <tr>
                             <td align="center" style="padding: 25px; background-color: #fafafa; font-size: 12px; color: #aaaaaa;">
-                                <p style="margin: 0;">&copy; 2026 Primepress Laundry. All rights reserved.</p>
+                                <p style="margin: 0;">&copy; 2026 Event Management System. All rights reserved.</p>
                                 <p style="margin: 8px 0 0;">
                                     <a href="#" style="color: #00d2ff; text-decoration: none;">Help Center</a> • 
                                     <a href="#" style="color: #00d2ff; text-decoration: none;">Security Tips</a>
@@ -290,7 +290,7 @@ exports.resetPasswordSuccessfulTemplate = (name)=> {
     `
 }
 
-exports.sendOTPEmail = async (name, otp) => {
+exports.sendOTPEmail = (name, otp) => {
     return `
 <!DOCTYPE html>
 <html lang="en">
@@ -334,7 +334,7 @@ exports.sendOTPEmail = async (name, otp) => {
                             <td align="center"
                                 style="padding:30px 20px; background-color:#ffffff; border-bottom:1px solid #eeeeee;">
                                 <h1 style="margin:0; color:#00d2ff; font-size:24px; font-weight:800; letter-spacing:1px;">
-                                    NOVAXCAPE
+                                    Event Management System
                                 </h1>
                             </td>
                         </tr>
@@ -385,11 +385,11 @@ exports.sendOTPEmail = async (name, otp) => {
                                 </p>
 
                                 <p style="margin:10px 0 0;">
-                                    Enjoy the fastest & most secure way to buy Airtime, Mobile Data & pay Bills.
+                                    Manage events, attendees, and registrations with ease.
                                 </p>
 
                                 <p style="margin:15px 0 0; font-weight:bold;">
-                                    NOVAXCAPE Team
+                                    Event Management System Team
                                 </p>
 
                             </td>

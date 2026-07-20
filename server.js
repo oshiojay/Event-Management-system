@@ -2,9 +2,19 @@ require('dotenv').config();
 const express = require('express');
 const PORT = process.env.PORT
 
+const router = require('./routes/user')
+const eventRouter = require('./routes/event')
+const registrationRouter = require('./routes/registration')
+const organizerRouter = require('./routes/organizer')
+
 const app = express();
 app.use(express.json());
 
+
+app.use('/api/v1', router)
+app.use('/api/v1', eventRouter)
+app.use('/api/v1', registrationRouter)
+app.use('/api/v1/organizer', organizerRouter)
 
 const mongoose = require('mongoose');
 

@@ -32,12 +32,16 @@ const userSchema = new mongoose.Schema({
     },
     otpExpire:{
         type: Date,
-         default: ()=>{
-        return Date.now() + (1000*60*5)
-}
-    }
+        default: ()=>{
+            return Date.now() + (1000*60*5)
+        }
+    },
+    role: {
+      type: String,
+      default: "user",
+    },
 }, {timestamps: true})
 
-const userModel = mongoose.model('Client', userSchema)
+const userModel = mongoose.model('User', userSchema)
 
 module.exports = userModel;
